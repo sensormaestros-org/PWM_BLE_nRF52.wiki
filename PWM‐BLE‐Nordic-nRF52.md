@@ -1,0 +1,4 @@
+This project is a simple Open Source project that simply produces a PWM signal on 2 pins and is targeted for the nRF52 DK and nRF52840 DK.  The project includes a BLE interface and has BLE characteristics to update the PWM Duty Cycle and PWM Frequency.  The Duty Cycle can be adjusted from 0-100% in increments of 1%.  The PWM Frequency can be adjusted from 200Hz to 12000Hz in increments of 100Hz.  Also available in the SensorMaestrs-Org is an open source Flutter mobile app that can be used to control the PWM Duty Cycle and Frequency via the App.  Currently the App only supports Android output as I don't have a means to easily compile the Flutter source to iOS.  If someone does and could help compile the Flutter code to target to iOS I can post the iOS version to my Apple Developer Account and get pushed to the Apple Store.
+
+PWM Outputs to P0.28 and LED1 on both DK's.
+
